@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <section class="section">
+    <div class="form">
+        <form action="form.php" onsubmit="handleSubmit(event)" method="post">
+            <h2>Form</h2>
+            <div class="input-box" >
+                 <input type="text" id="username" onblur="validateUsername()">
+                 <label for="Username">Username</label>
+                 <span class="icon"><i class="fa-solid fa-user" class="icon"></i></span>
+            </div>
+            <div id = "error"></div>
+            <div class="input-box"  >
+                <input type="email" id="email" onblur="validateEmail()">
+                <label for="email">Email</label>
+                <span class="icon"><i class="fa-solid fa-address-card" class="icon"></i></span>
+            </div>
+
+            <div class="input-box" >
+                <input type="password" id="password" >
+                <label for="password">Password</label>
+                <span class="icon"><i class="fa-solid fa-lock icon"></i></span>
+            </div>
+            
+            <button type="submit">submit</button>
+        </form>
+
+    </div>
+    </section>
+</body>
+<script src = "script.js"></script>
+</html>
